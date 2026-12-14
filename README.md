@@ -1,15 +1,18 @@
 # Monero Research Lab
 
-Copyright (c) 2014-2018, The Monero Project
+Copyright (c) 2014-2026, The Monero Project
 
 ## Research Resources
 
-Web: [getmonero.org](https://getmonero.org)  
-Forum: [forum.getmonero.org](https://forum.getmonero.org) 
-IRC on Freenode:
-- [#monero-research-lab](http://webchat.freenode.net/?randomnick=1&channels=%23monero-research-lab&prompt=1&uio=d4)
-- [#monero-dev](http://webchat.freenode.net/?randomnick=1&channels=%23monero-dev&prompt=1&uio=d4)
-- [#kovri-dev](http://webchat.freenode.net/?randomnick=1&channels=%23kovri-dev&prompt=1&uio=d4)
+Monero Project website: [getmonero.org](https://www.getmonero.org/resources/research-lab/)  
+
+Research papers: [moneroresearch.info](https://moneroresearch.info)
+
+Text chat for meetings and discussion:
+- [Matrix](https://matrix.to/#/#monero-research-lab:monero.social) | [IRC: Libera.chat, #monero-research-lab](https://libera.chat/)
+- Weekly meetings (open to all) are Wednesdays at 17:00 UTC and posted in [the meta repo](https://github.com/monero-project/meta/issues).
+
+Research topics are organized in [this repo's issues](https://github.com/monero-project/research-lab/issues).
 
 ## Vulnerability Response
 
